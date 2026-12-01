@@ -134,7 +134,9 @@ Guia completo (macOS, Linux, Windows, Edge, Brave): [docs/install.md](docs/insta
 
 Critérios de aceite em [docs/roadmap.md](docs/roadmap.md).
 
-## Estrutura
+## Estrutura planejada
+
+> Nenhum código de runtime existe ainda neste repositório — os pacotes abaixo são criados no M0. Por enquanto, `docs/` é o conteúdo real.
 
 ```
 browser-control/
